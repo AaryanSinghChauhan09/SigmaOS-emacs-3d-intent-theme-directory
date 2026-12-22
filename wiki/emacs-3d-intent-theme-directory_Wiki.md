@@ -4,7 +4,7 @@ Emacs 3D intent theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-intent-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
