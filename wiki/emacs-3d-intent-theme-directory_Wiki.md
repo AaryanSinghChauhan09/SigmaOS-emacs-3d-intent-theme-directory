@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-intent-theme-directory Component Wiki
 
-Emacs 3D intent theme directory
+Emacs 3D intent theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 
